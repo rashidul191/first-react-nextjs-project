@@ -36,6 +36,9 @@ export default function RootLayout({ children }) {
             <li>
               <Link href={"/blog"}>Blog</Link>
             </li>
+            <li>
+              <Link href={"/post"}>Post</Link>
+            </li>
           </ul>
         </nav>
         {children}
