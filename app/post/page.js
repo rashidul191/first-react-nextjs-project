@@ -2,6 +2,14 @@ import getApiData from "@/lib/getApiData";
 import Link from "next/link";
 import React from "react";
 
+export async function generateMetadata() {
+  return {
+    title: "Post Page",
+    description: "Page Description",
+    keywords: ["Blog", "Articles", "post"],
+  };
+}
+
 export default async function Post() {
   let posts = await getApiData("/posts");
   return (
